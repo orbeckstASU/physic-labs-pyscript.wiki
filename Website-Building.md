@@ -1,8 +1,9 @@
 This project includes the creation of a website, which means utilizing HTML for creating the website, and CSS to style it accordingly.  
 A simple shell of a website looks like this:
 
-<!DOCTYPE html>
-<html lang="en">
+```html
+ <!DOCTYPE html>
+ <html lang="en">
 
 <head>
     <title></title>
@@ -28,3 +29,4 @@ A simple shell of a website looks like this:
 </body>
 
 </html>
+```
